@@ -1,0 +1,92 @@
+export const mockDiagnoses = [
+  {
+    code: "A00",
+    name_en: "Cholera",
+    name_id: "Kolera",
+    isActive: true,
+  },
+  {
+    code: "A01.0",
+    name_en: "Typhoid fever",
+    name_id: "Tifus / Tipes",
+    isActive: true,
+  },
+  {
+    code: "A37",
+    name_en: "Whooping cough",
+    name_id: "Batuk Rejan",
+    isActive: true,
+  },
+  {
+    code: "A90",
+    name_en: "Dengue fever [classical dengue]",
+    name_id: "Demam Berdarah (DBD)",
+    isActive: true,
+  },
+  {
+    code: "B05",
+    name_en: "Measles",
+    name_id: "Campak",
+    isActive: true,
+  },
+  {
+    code: "B26",
+    name_en: "Mumps",
+    name_id: "Gondongan",
+    isActive: true,
+  },
+  {
+    code: "E11",
+    name_en: "Type 2 diabetes mellitus",
+    name_id: "Diabetes Melitus Tipe 2",
+    isActive: true,
+  },
+  {
+    code: "I10",
+    name_en: "Essential (primary) hypertension",
+    name_id: "Hipertensi / Darah Tinggi",
+    isActive: true,
+  },
+  {
+    code: "J00",
+    name_en: "Acute nasopharyngitis [common cold]",
+    name_id: "Flu / Pilek",
+    isActive: true,
+  },
+  {
+    code: "J06.9",
+    name_en: "Acute upper respiratory infection, unspecified",
+    name_id: "ISPA",
+    isActive: true,
+  },
+  {
+    code: "J18.9",
+    name_en: "Pneumonia, unspecified",
+    name_id: "Radang Paru-paru",
+    isActive: true,
+  },
+  {
+    code: "K29.7",
+    name_en: "Gastritis, unspecified",
+    name_id: "Maag / Asam Lambung",
+    isActive: true,
+  },
+  {
+    code: "R50.9",
+    name_en: "Fever, unspecified",
+    name_id: "Demam",
+    isActive: true,
+  },
+  {
+    code: "S00",
+    name_en: "Superficial injury of head",
+    name_id: "Cedera Kepala Ringan",
+    isActive: true,
+  },
+  {
+    code: "Z00.0",
+    name_en: "General medical examination",
+    name_id: "Medical Check Up (MCU)",
+    isActive: false,
+  },
+];

@@ -1,0 +1,32 @@
+export const mockPatients = [
+  {
+    id: 1,
+    norm: "2401-0001",
+    nik: "1234567890123456",
+    nama: "Budi Santoso",
+    tglLahir: "1985-05-20",
+    gender: "Laki-laki",
+    alamat: "Jl. Merpati No. 10, Sleman, Yogyakarta",
+    phone: "081234567890",
+  },
+  {
+    id: 2,
+    norm: "2401-0002",
+    nik: "9876543210987654",
+    nama: "Siti Aminah",
+    tglLahir: "1990-11-12",
+    gender: "Perempuan",
+    alamat: "Jl. Kenari No. 5, Bantul, Yogyakarta",
+    phone: "081987654321",
+  },
+  {
+    id: 3,
+    norm: "2312-0045",
+    nik: "3404012005920001",
+    nama: "Agus Setiawan",
+    tglLahir: "1978-03-30",
+    gender: "Laki-laki",
+    alamat: "Perum Griya Indah Blok C3, Godean",
+    phone: "085643210987",
+  },
+];
